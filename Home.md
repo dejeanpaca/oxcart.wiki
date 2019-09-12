@@ -1,3 +1,3 @@
 The oX engine
 
-- [TODO List](dejeanpaca/oxcart/wiki/Todo/)
+- [TODO List](/dejeanpaca/oxcart/wiki/TODO)
