@@ -14,3 +14,4 @@ These are just some TODOs I may or may not get around to doing, but are here as 
 - [ ] Slider widget
 - [ ] Templates for new files
 - [ ] Project statistics (files, file sizes, counts of specific asset types (texture/material/...))
+- [ ] Implement system process progress bar display (taskbar icon)
